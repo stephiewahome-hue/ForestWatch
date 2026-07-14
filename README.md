@@ -57,7 +57,7 @@ Trained a small U-Net on 13 images, validated on 3 held-out images, 30 epochs.
 | Pixel accuracy | 63.6% | A coin flip gets ~50%, so the model learned *something*, but not much |
 | IoU (forest overlap) | 44.7% | A solid model usually scores 80%+ here |
 
-## Known limitations (write these up honestly in any report)
+## Known limitations
 
 1. **Dataset is far too small.** 13 training images is not enough for a
    segmentation model to learn a generalizable concept of "forest" - it
